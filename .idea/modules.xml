@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/BibliotecaHerencia/BibliotecaHerencia.iml" filepath="$PROJECT_DIR$/BibliotecaHerencia/BibliotecaHerencia.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Calcular/Calcular.iml" filepath="$PROJECT_DIR$/Calcular/Calcular.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JavaExamenAlexandra/JavaExamenAlexandra.iml" filepath="$PROJECT_DIR$/JavaExamenAlexandra/JavaExamenAlexandra.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Programacion.iml" filepath="$PROJECT_DIR$/Programacion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RecuProgAlexandra/RecuProgAlexandra.iml" filepath="$PROJECT_DIR$/RecuProgAlexandra/RecuProgAlexandra.iml" />
+    </modules>
+  </component>
+</project>

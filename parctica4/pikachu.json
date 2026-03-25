@@ -1,0 +1,8 @@
+{
+  "nombre": "Pikachu",
+  "ataque": 65,
+  "defensa": 30,
+  "vida": 0,
+  "tipo": "Electrico",
+  "peleas": 5
+}

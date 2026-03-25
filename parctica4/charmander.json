@@ -1,0 +1,8 @@
+{
+  "nombre": "Charmander",
+  "ataque": 70,
+  "defensa": 35,
+  "vida": 200,
+  "tipo": "Fuego",
+  "peleas": 5
+}
